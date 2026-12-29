@@ -1,13 +1,13 @@
 {
-  "updatedAt": "28/12 16:38",
-  "eurusd": 1.0673,
+  "updatedAt": "29/12 01:05",
+  "eurusd": 1.068,
   "chicago": [
     {
       "name": "Milho",
       "commodity": "corn",
       "contract": "Mar-27",
-      "value": 4.3775,
-      "change": -0.08,
+      "value": 4.38,
+      "change": -0.0775,
       "history": [
         {
           "date": "2025-12-29",
@@ -1011,7 +1011,7 @@
         },
         {
           "date": "2026-12-28",
-          "value": 4.3775
+          "value": 4.38
         }
       ]
     },
@@ -1019,8 +1019,8 @@
       "name": "Milho",
       "commodity": "corn",
       "contract": "Mai-27",
-      "value": 4.4875,
-      "change": -0.0825,
+      "value": 4.4825,
+      "change": -0.0875,
       "history": [
         {
           "date": "2025-12-29",
@@ -2024,7 +2024,7 @@
         },
         {
           "date": "2026-12-28",
-          "value": 4.4875
+          "value": 4.4825
         }
       ]
     },
@@ -2032,8 +2032,8 @@
       "name": "Milho",
       "commodity": "corn",
       "contract": "Jul-27",
-      "value": 4.575,
-      "change": -0.0875,
+      "value": 4.5725,
+      "change": -0.09,
       "history": [
         {
           "date": "2025-12-29",
@@ -3037,7 +3037,7 @@
         },
         {
           "date": "2026-12-28",
-          "value": 4.575
+          "value": 4.5725
         }
       ]
     },
@@ -3045,8 +3045,8 @@
       "name": "Milho",
       "commodity": "corn",
       "contract": "Set-27",
-      "value": 4.6,
-      "change": -0.085,
+      "value": 4.605,
+      "change": -0.08,
       "history": [
         {
           "date": "2025-12-29",
@@ -4050,7 +4050,7 @@
         },
         {
           "date": "2026-12-28",
-          "value": 4.6
+          "value": 4.605
         }
       ]
     },
@@ -4058,8 +4058,8 @@
       "name": "Trigo",
       "commodity": "wheat",
       "contract": "Mar-27",
-      "value": 5.3875,
-      "change": -0.115,
+      "value": 5.375,
+      "change": -0.1275,
       "history": [
         {
           "date": "2025-12-29",
@@ -5063,7 +5063,7 @@
         },
         {
           "date": "2026-12-28",
-          "value": 5.3875
+          "value": 5.375
         }
       ]
     },
@@ -5071,8 +5071,8 @@
       "name": "Trigo",
       "commodity": "wheat",
       "contract": "Mai-27",
-      "value": 5.4775,
-      "change": -0.1125,
+      "value": 5.4675,
+      "change": -0.1225,
       "history": [
         {
           "date": "2025-12-29",
@@ -6076,7 +6076,7 @@
         },
         {
           "date": "2026-12-28",
-          "value": 5.4775
+          "value": 5.4675
         }
       ]
     },
@@ -6084,8 +6084,8 @@
       "name": "Trigo",
       "commodity": "wheat",
       "contract": "Jul-27",
-      "value": 5.58,
-      "change": -0.11,
+      "value": 5.5775,
+      "change": -0.1125,
       "history": [
         {
           "date": "2025-12-29",
@@ -7089,7 +7089,7 @@
         },
         {
           "date": "2026-12-28",
-          "value": 5.58
+          "value": 5.5775
         }
       ]
     },
@@ -7097,8 +7097,8 @@
       "name": "Trigo",
       "commodity": "wheat",
       "contract": "Set-27",
-      "value": 5.735,
-      "change": -0.11,
+      "value": 5.7325,
+      "change": -0.1125,
       "history": [
         {
           "date": "2025-12-29",
@@ -8102,7 +8102,7 @@
         },
         {
           "date": "2026-12-28",
-          "value": 5.735
+          "value": 5.7325
         }
       ]
     },
@@ -8110,8 +8110,8 @@
       "name": "Soja",
       "commodity": "soybean",
       "contract": "Jan-27",
-      "value": 12.555,
-      "change": -0.235,
+      "value": 12.58,
+      "change": -0.21,
       "history": [
         {
           "date": "2025-12-29",
@@ -9115,7 +9115,7 @@
         },
         {
           "date": "2026-12-28",
-          "value": 12.555
+          "value": 12.58
         }
       ]
     },
@@ -9123,8 +9123,8 @@
       "name": "Soja",
       "commodity": "soybean",
       "contract": "Mar-27",
-      "value": 12.5275,
-      "change": -0.2375,
+      "value": 12.545,
+      "change": -0.22,
       "history": [
         {
           "date": "2025-12-29",
@@ -10128,7 +10128,7 @@
         },
         {
           "date": "2026-12-28",
-          "value": 12.5275
+          "value": 12.545
         }
       ]
     },
@@ -10136,8 +10136,8 @@
       "name": "Soja",
       "commodity": "soybean",
       "contract": "Mai-27",
-      "value": 12.57,
-      "change": -0.2525,
+      "value": 12.59,
+      "change": -0.2325,
       "history": [
         {
           "date": "2025-12-29",
@@ -11141,7 +11141,7 @@
         },
         {
           "date": "2026-12-28",
-          "value": 12.57
+          "value": 12.59
         }
       ]
     },
@@ -11149,8 +11149,8 @@
       "name": "Soja",
       "commodity": "soybean",
       "contract": "Jul-27",
-      "value": 12.6175,
-      "change": -0.255,
+      "value": 12.6425,
+      "change": -0.23,
       "history": [
         {
           "date": "2025-12-29",
@@ -12154,7 +12154,7 @@
         },
         {
           "date": "2026-12-28",
-          "value": 12.6175
+          "value": 12.6425
         }
       ]
     },
@@ -12162,8 +12162,8 @@
       "name": "Soja",
       "commodity": "soybean",
       "contract": "Ago-27",
-      "value": 12.405,
-      "change": -0.2475,
+      "value": 12.43,
+      "change": -0.2225,
       "history": [
         {
           "date": "2025-12-29",
@@ -13167,7 +13167,7 @@
         },
         {
           "date": "2026-12-28",
-          "value": 12.405
+          "value": 12.43
         }
       ]
     }
@@ -13176,8 +13176,8 @@
     {
       "name": "Milho",
       "contract": "Mar-27",
-      "value": 266.5,
-      "change": -2.0,
+      "value": 267.0,
+      "change": -1.5,
       "history": [
         {
           "date": "2024-08-06",
@@ -15625,15 +15625,19 @@
         },
         {
           "date": "2026-12-28",
-          "value": 266.5
+          "value": 267.0
+        },
+        {
+          "date": "2026-12-29",
+          "value": 267.0
         }
       ]
     },
     {
       "name": "Milho",
       "contract": "Jun-27",
-      "value": 263.0,
-      "change": -1.5,
+      "value": 263.5,
+      "change": -1.0,
       "history": [
         {
           "date": "2024-11-06",
@@ -17817,15 +17821,19 @@
         },
         {
           "date": "2026-12-28",
-          "value": 263.0
+          "value": 263.5
+        },
+        {
+          "date": "2026-12-29",
+          "value": 263.5
         }
       ]
     },
     {
       "name": "Milho",
       "contract": "Ago-27",
-      "value": 265.25,
-      "change": 0.75,
+      "value": 263.75,
+      "change": -0.75,
       "history": [
         {
           "date": "2025-03-06",
@@ -19677,15 +19685,19 @@
         },
         {
           "date": "2026-12-28",
-          "value": 265.25
+          "value": 263.75
+        },
+        {
+          "date": "2026-12-29",
+          "value": 263.75
         }
       ]
     },
     {
       "name": "Milho",
       "contract": "Nov-27",
-      "value": 227.75,
-      "change": -4.0,
+      "value": 227.5,
+      "change": -4.25,
       "history": [
         {
           "date": "2025-06-06",
@@ -21285,14 +21297,18 @@
         },
         {
           "date": "2026-12-28",
-          "value": 227.75
+          "value": 227.5
+        },
+        {
+          "date": "2026-12-29",
+          "value": 227.5
         }
       ]
     },
     {
       "name": "Milho",
       "contract": "Mar-28",
-      "value": 235.5,
+      "value": 234.75,
       "change": -0.75,
       "history": [
         {
@@ -22721,15 +22737,19 @@
         },
         {
           "date": "2026-12-28",
-          "value": 235.5
+          "value": 234.75
+        },
+        {
+          "date": "2026-12-29",
+          "value": 234.75
         }
       ]
     },
     {
       "name": "Trigo mole",
       "contract": "Mar-27",
-      "value": 233.75,
-      "change": -2.75,
+      "value": 234.25,
+      "change": -2.25,
       "history": [
         {
           "date": "2024-03-12",
@@ -25585,15 +25605,19 @@
         },
         {
           "date": "2026-12-28",
-          "value": 233.75
+          "value": 234.25
+        },
+        {
+          "date": "2026-12-29",
+          "value": 234.25
         }
       ]
     },
     {
       "name": "Trigo mole",
       "contract": "Mai-27",
-      "value": 230.0,
-      "change": -2.75,
+      "value": 230.25,
+      "change": -2.5,
       "history": [
         {
           "date": "2024-05-13",
@@ -28285,15 +28309,19 @@
         },
         {
           "date": "2026-12-28",
-          "value": 230.0
+          "value": 230.25
+        },
+        {
+          "date": "2026-12-29",
+          "value": 230.25
         }
       ]
     },
     {
       "name": "Trigo mole",
       "contract": "Set-27",
-      "value": 218.5,
-      "change": -2.75,
+      "value": 218.75,
+      "change": -2.5,
       "history": [
         {
           "date": "2024-09-11",
@@ -30637,15 +30665,19 @@
         },
         {
           "date": "2026-12-28",
-          "value": 218.5
+          "value": 218.75
+        },
+        {
+          "date": "2026-12-29",
+          "value": 218.75
         }
       ]
     },
     {
       "name": "Trigo mole",
       "contract": "Dez-27",
-      "value": 224.0,
-      "change": -2.5,
+      "value": 224.25,
+      "change": -2.25,
       "history": [
         {
           "date": "2024-12-11",
@@ -32729,15 +32761,19 @@
         },
         {
           "date": "2026-12-28",
-          "value": 224.0
+          "value": 224.25
+        },
+        {
+          "date": "2026-12-29",
+          "value": 224.25
         }
       ]
     },
     {
       "name": "Trigo mole",
       "contract": "Mar-28",
-      "value": 229.0,
-      "change": -1.5,
+      "value": 228.5,
+      "change": -2.0,
       "history": [
         {
           "date": "2025-03-11",
@@ -34577,15 +34613,19 @@
         },
         {
           "date": "2026-12-28",
-          "value": 229.0
+          "value": 228.5
+        },
+        {
+          "date": "2026-12-29",
+          "value": 228.5
         }
       ]
     },
     {
       "name": "Colza",
       "contract": "Fev-27",
-      "value": 528.5,
-      "change": -3.0,
+      "value": 532.0,
+      "change": 0.5,
       "history": [
         {
           "date": "2024-08-01",
@@ -37045,15 +37085,19 @@
         },
         {
           "date": "2026-12-28",
-          "value": 528.5
+          "value": 532.0
+        },
+        {
+          "date": "2026-12-29",
+          "value": 532.0
         }
       ]
     },
     {
       "name": "Colza",
       "contract": "Mai-27",
-      "value": 531.75,
-      "change": -3.25,
+      "value": 534.75,
+      "change": -0.25,
       "history": [
         {
           "date": "2024-11-01",
@@ -39249,15 +39293,19 @@
         },
         {
           "date": "2026-12-28",
-          "value": 531.75
+          "value": 534.75
+        },
+        {
+          "date": "2026-12-29",
+          "value": 534.75
         }
       ]
     },
     {
       "name": "Colza",
       "contract": "Ago-27",
-      "value": 507.75,
-      "change": -2.0,
+      "value": 510.5,
+      "change": 0.75,
       "history": [
         {
           "date": "2025-02-03",
@@ -41201,15 +41249,19 @@
         },
         {
           "date": "2026-12-28",
-          "value": 507.75
+          "value": 510.5
+        },
+        {
+          "date": "2026-12-29",
+          "value": 510.5
         }
       ]
     },
     {
       "name": "Colza",
       "contract": "Nov-27",
-      "value": 513.75,
-      "change": -2.0,
+      "value": 516.0,
+      "change": 0.25,
       "history": [
         {
           "date": "2025-05-02",
@@ -42909,15 +42961,19 @@
         },
         {
           "date": "2026-12-28",
-          "value": 513.75
+          "value": 516.0
+        },
+        {
+          "date": "2026-12-29",
+          "value": 516.0
         }
       ]
     },
     {
       "name": "Colza",
       "contract": "Fev-28",
-      "value": 515.75,
-      "change": -2.0,
+      "value": 516.0,
+      "change": 0.25,
       "history": [
         {
           "date": "2025-08-01",
@@ -44357,7 +44413,11 @@
         },
         {
           "date": "2026-12-28",
-          "value": 515.75
+          "value": 516.0
+        },
+        {
+          "date": "2026-12-29",
+          "value": 516.0
         }
       ]
     }
@@ -45580,10 +45640,14 @@
     },
     {
       "date": "2026-12-28",
-      "value": 1.0673
+      "value": 1.0698
+    },
+    {
+      "date": "2026-12-29",
+      "value": 1.068
     }
   ],
-  "wti": 79.58,
+  "wti": 80.15,
   "wtiHistory": [
     {
       "date": "2025-12-29",
@@ -46586,11 +46650,11 @@
       "value": 80.93
     },
     {
-      "date": "2026-12-28",
-      "value": 79.58
+      "date": "2026-12-29",
+      "value": 80.15
     }
   ],
-  "brent": 87.43,
+  "brent": 88.07,
   "brentHistory": [
     {
       "date": "2025-12-29",
@@ -47593,8 +47657,8 @@
       "value": 90.8
     },
     {
-      "date": "2026-12-28",
-      "value": 87.43
+      "date": "2026-12-29",
+      "value": 88.07
     }
   ],
   "mapa": [
@@ -48474,15 +48538,11 @@
       "reference": true
     }
   ],
-  "eurusdChange": -0.0002,
-  "wtiChange": -1.35,
-  "brentChange": -3.37,
-  "energyPT": 69.86,
+  "eurusdChange": -0.0018,
+  "wtiChange": -0.78,
+  "brentChange": -2.73,
+  "energyPT": 134.82,
   "energyPTHistory": [
-    {
-      "date": "2025-11-13",
-      "value": 31.9
-    },
     {
       "date": "2025-11-14",
       "value": 29.39
@@ -50078,15 +50138,15 @@
     {
       "date": "2026-12-28",
       "value": 69.86
+    },
+    {
+      "date": "2026-12-29",
+      "value": 134.82
     }
   ],
-  "energyPTChange": 14.35,
-  "gasPT": 65.75,
+  "energyPTChange": 64.96,
+  "gasPT": 65.76,
   "gasPTHistory": [
-    {
-      "date": "2025-11-12",
-      "value": 31.03
-    },
     {
       "date": "2025-11-13",
       "value": 29.68
@@ -51682,9 +51742,13 @@
     {
       "date": "2026-12-27",
       "value": 65.75
+    },
+    {
+      "date": "2026-12-28",
+      "value": 65.76
     }
   ],
-  "gasPTChange": 5.78,
+  "gasPTChange": 0.01,
   "risoNovara": [
     {
       "name": "Corpettone",
