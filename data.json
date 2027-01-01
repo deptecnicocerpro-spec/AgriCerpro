@@ -1,5 +1,5 @@
 {
-  "updatedAt": "01/01 14:57",
+  "updatedAt": "01/01 21:41",
   "eurusd": 1.0552,
   "chicago": [
     {
@@ -52351,12 +52351,8 @@
     }
   ],
   "energyPTChange": -24.51,
-  "gasPT": 65.42,
+  "gasPT": 66.52,
   "gasPTHistory": [
-    {
-      "date": "2025-11-16",
-      "value": 29.47
-    },
     {
       "date": "2025-11-17",
       "value": 31.95
@@ -53952,9 +53948,13 @@
     {
       "date": "2026-12-31",
       "value": 65.42
+    },
+    {
+      "date": "2027-01-01",
+      "value": 66.52
     }
   ],
-  "gasPTChange": 0.42,
+  "gasPTChange": 1.1,
   "risoNovara": [
     {
       "name": "Corpettone",
